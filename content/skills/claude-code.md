@@ -21,8 +21,8 @@ origin:
   linkedinUrl: https://www.linkedin.com/feed/update/urn:li:share:7496174235594235904/
   postedAt: 2026-08-20
 metrics:
-  githubStars: 157358
-  lastCommit: 2026-11-28
+  githubStars: 157459
+  lastCommit: 2026-11-29
   archived: false
 addedAt: 2026-09-15
 updatedAt: 2026-09-15

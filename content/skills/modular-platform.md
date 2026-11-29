@@ -20,7 +20,7 @@ origin:
   postedAt: 2026-08-23
 metrics:
   githubStars: 30221
-  lastCommit: 2026-11-28
+  lastCommit: 2026-11-29
   license: NOASSERTION
   archived: false
 addedAt: 2026-09-15

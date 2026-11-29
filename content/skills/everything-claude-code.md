@@ -17,7 +17,7 @@ links:
   source: https://github.com/affaan-m/ECC
   install: npx ecc-universal setup
 metrics:
-  githubStars: 312117
+  githubStars: 312718
   lastCommit: 2026-11-23
   license: MIT
   archived: false
