@@ -18,8 +18,8 @@ links:
   docs: https://support.claude.com/en/articles/12512198-creating-custom-skills
   install: /plugin marketplace add anthropics/skills
 metrics:
-  githubStars: 202610
-  lastCommit: 2026-11-16
+  githubStars: 203210
+  lastCommit: 2026-12-01
   archived: false
 addedAt: 2026-09-15
 updatedAt: 2026-09-15
