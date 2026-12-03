@@ -19,7 +19,7 @@ origin:
   linkedinUrl: https://www.linkedin.com/feed/update/urn:li:share:7500522873321816064/
   postedAt: 2026-09-01
 metrics:
-  githubStars: 84898
+  githubStars: 85130
   lastCommit: 2026-12-01
   license: AGPL-3.0
   archived: false

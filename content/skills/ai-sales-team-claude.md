@@ -17,7 +17,7 @@ links:
   source: https://github.com/zubair-trabzada/ai-sales-team-claude
   install: curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/ai-sales-team-claude/main/install.sh | bash
 metrics:
-  githubStars: 1607
+  githubStars: 1614
   lastCommit: 2026-03-27
   license: MIT
   archived: false

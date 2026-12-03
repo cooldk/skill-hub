@@ -18,8 +18,8 @@ links:
   docs: https://dspy.ai
   install: pip install dspy
 metrics:
-  githubStars: 39332
-  lastCommit: 2026-12-01
+  githubStars: 39351
+  lastCommit: 2026-12-02
   license: MIT
   archived: false
 addedAt: 2026-09-15

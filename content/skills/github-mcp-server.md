@@ -16,8 +16,8 @@ author:
 links:
   source: https://github.com/github/github-mcp-server
 metrics:
-  githubStars: 34900
-  lastCommit: 2026-12-01
+  githubStars: 34928
+  lastCommit: 2026-12-02
   license: MIT
   archived: false
 addedAt: 2026-09-15
