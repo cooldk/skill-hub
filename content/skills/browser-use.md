@@ -17,8 +17,8 @@ links:
   source: https://github.com/browser-use/browser-use
   install: pip install browser-use
 metrics:
-  githubStars: 122611
-  lastCommit: 2026-12-02
+  githubStars: 122717
+  lastCommit: 2026-12-04
   license: MIT
   archived: false
 addedAt: 2026-09-15

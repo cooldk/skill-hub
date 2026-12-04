@@ -17,8 +17,8 @@ links:
   source: https://github.com/anthropics/skills/tree/main/skills/docx
   install: /plugin marketplace add anthropics/skills
 metrics:
-  githubStars: 203685
-  lastCommit: 2026-12-01
+  githubStars: 204110
+  lastCommit: 2026-12-03
   archived: false
 addedAt: 2026-09-15
 updatedAt: 2026-09-15
